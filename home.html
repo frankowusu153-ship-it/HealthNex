@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Nex</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: #f5f7fa;
+    }
+
+    header {
+        background: linear-gradient(135deg, #1e90ff, #40e62a);
+        padding: 15px 0;
+        color: white;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    /* ====== NEW MODERN NAVIGATION BAR ====== */
+    nav {
+        background-color: #ffffff;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #2c3e50;
+        font-weight: 600;
+        font-size: 16px;
+        margin: 0 15px;
+        padding: 10px 18px;
+        border-radius: 8px;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    nav a:hover {
+        background-color: #00b894;
+        color: white;
+    }
+
+    /* ====== Service Section ====== */
+    section {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    section h2 {
+        color: #006d77;
+        margin-bottom: 30px;
+    }
+
+    .service-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .service-item {
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+    }
+
+    .service-item:hover {
+        transform: translateY(-5px);
+    }
+
+    .service-item img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .service-item h3 {
+        margin: 10px 0;
+        color: #00b894;
+    }
+
+    .service-item p {
+        padding: 0 15px 20px;
+        color: #555;
+        font-size: 14px;
+    }
+
+    footer {
+        background-color: #006d77;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 40px;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Health Nex Services</h1>
+    <marquee><h3 style="color: white;">Scan smarter. Live better.</h3></marquee>
+</header>
+<img src="bb.png" alt="HealthNex Logo" style="width: 160px; height: 180px;">
+
+<nav>
+    
+    
+    <a href="scan.html">Scan</a>
+    <a href="hospital.html">Hospitals</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="gym.html">Gyms</a>
+    <a href="insurance.html">Insurance</a>
+    
+</nav>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="service-gallery">
+        <div class="service-item" id="hospital">
+            <img src="hs1.jpg" alt="Hospital Service">
+            <h3><a href="hospital.html" style="color: #00b894;">Hospitals</a></h3>
+            <p>Access top-tier healthcare facilities and specialists for all your medical needs.</p>
+        </div>
+
+        <div class="service-item" id="scan">
+            <img src="xr.jpg" alt="Scan Service">
+            <h3><a href="index.html" style="color: #00b894;">Scans</a></h3>
+            <p>Book high-quality diagnostic scans with instant results and medical reports.</p>
+        </div>
+
+        <div class="service-item" id="pharmacy">
+            <img src="ph.jpg" alt="Pharmacy Service">
+            <h3><a href="pharmacy.html" style="color: #00b894;">Pharmacy</a></h3>
+            <p>Get your prescriptions delivered quickly from trusted pharmacies near you.</p>
+        </div>
+
+        <div class="service-item" id="gyms">
+            <img src="gy.jpg" alt="Gym Service">
+            <h3><a href="gym.html" style="color: #00b894;">Gyms</a></h3>
+            <p>Join our partner gyms and wellness centers to stay active and healthy.</p>
+        </div>
+
+        <div class="service-item" id="insurance">
+            <img src="in.jpg" alt="Insurance Service">
+            <h3><a href="insurance.html" style="color: #00b894;">Insurance</a></h3>
+            <p>Partnered with reliable insurance companies to keep your health covered.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <marquee>&copy; 2025 Health Nex | All Rights Reserved</marquee>
+</footer>
+
+</body>
+</html>

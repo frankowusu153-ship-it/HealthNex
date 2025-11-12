@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Health Checker</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fb;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ----- HEADER ----- */
+    header {
+      background-color: #ffffff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      flex-wrap: wrap;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    header img {
+      width: 150px;
+      height: 200px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #2c3e50;
+      margin: 0;
+    }
+
+    /* ----- NAVIGATION ----- */
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: 600;
+      font-size: 16px;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #3498db;
+      color: white;
+    }
+
+    /* ----- MAIN CONTENT ----- */
+    main {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    textarea {
+      width: 80%;
+      height: 150px;
+      border-radius: 12px;
+      font-size: 16px;
+      padding: 12px;
+      border: 2px solid #cbd5e0;
+      outline: none;
+      resize: none;
+      transition: border-color 0.3s ease;
+      background-color: #ffffff;
+    }
+
+    textarea:focus {
+      border-color: #3498db;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 30px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #2176bd;
+    }
+
+    #result {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #2c3e50;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      display: inline-block;
+      width: 80%;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    #hospitalBtn {
+      display: none;
+      margin-top: 20px;
+      background-color: #27ae60;
+      border: none;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    #hospitalBtn:hover {
+      background-color: #1e8449;
+    }
+
+    footer {
+      margin-top: 60px;
+      background-color: #ffffff;
+      padding: 20px;
+      text-align: center;
+      color: #777;
+      font-size: 14px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER + NAV -->
+  <header>
+    <div class="logo">
+      <img src="bb.png" alt="Health Checker Logo">
+      <h1>Health Nex</h1>
+    </div>
+
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="gym.html">Gyms</a>
+      <a href="hospital.html">Hospitals</a>
+      <a href="insurance.html">Insurance</a>
+      <a href="pharmacy.html">Pharmacy</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section id="checker">
+      <h2>Describe your symptoms below</h2>
+      <p>Type how you feel and click “Check Health”</p>
+
+      <textarea id="symptoms" placeholder="Example: I have a fever and sore throat..."></textarea><br>
+      <button onclick="checkHealth()">Check Health</button>
+
+      <div id="result"></div>
+      <button id="hospitalBtn" onclick="window.location.href='hospital.html'">Find Nearby Hospitals</button>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Smart Health Checker | Designed for easy health guidance
+  </footer>
+
+  <script>
+    function checkHealth() {
+      const input = document.getElementById("symptoms").value.toLowerCase();
+      const resultDiv = document.getElementById("result");
+      const hospitalBtn = document.getElementById("hospitalBtn");
+      let diagnosis = "";
+
+      hospitalBtn.style.display = "none"; // Hide button first
+
+      if (input.trim() === "") {
+        diagnosis = "Please enter your symptoms to proceed.";
+      }
+
+      else if (input.includes("fever") && input.includes("headache")) {
+        diagnosis = "Possible malaria or flu. Stay hydrated and see a doctor if symptoms persist.";
+        hospitalBtn.style.display = "inline-block";
+      }
+
+      else if (input.includes("fever") && input.includes("cough")) {
+        diagnosis = "Could be a chest infection or flu. Visit a hospital if coughing continues.";
+        hospitalBtn.style.display = "inline-block";
+      }
+
+      else if (input.includes("sore throat") || input.includes("cough")) {
+        diagnosis = "Likely a cold or throat infection. Drink warm fluids and rest.";
+        hospitalBtn.style.display = "inline-block";
+      }
+
+      else if (input.includes("stomach") && input.includes("pain")) {
+        diagnosis = "Possible food poisoning or ulcer. If pain is severe, go to the hospital.";
+        hospitalBtn.style.display = "inline-block";
+      }
+
+      else if (input.includes("vomit") || input.includes("vomiting")) {
+        diagnosis = "You may have food poisoning or a stomach infection. Stay hydrated and visit a doctor.";
+        hospitalBtn.style.display = "inline-block";
+      }
+
+      else if (input.includes("chest pain") || input.includes("shortness of breath")) {
+        diagnosis = "⚠️ Possible heart or respiratory issue. Please seek medical attention immediately.";
+        hospitalBtn.style.display = "inline-block";
+      }
+
+      else {
+        diagnosis = "Unable to determine from the given symptoms. Please visit a healthcare professional.";
+        hospitalBtn.style.display = "inline-block";
+      }
+
+      resultDiv.innerText = diagnosis;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Nex - Partner Pharmacy</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: #f5f7fa;
+    }
+
+    header {
+        background: linear-gradient(135deg, #1e90ff, #00b894);
+        padding: 20px;
+        color: white;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+    }
+    
+
+    /* Navigation Bar */
+    nav {
+        background-color: white;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        padding: 10px 0;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+        flex-wrap: wrap;
+    }
+
+    nav ul li {
+        margin: 5px 15px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #006d77;
+        font-weight: 600;
+        padding: 8px 15px;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        background-color: #00b894;
+        color: white;
+    }
+
+    
+    section {
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    h2 {
+        color: #006d77;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .pharmacy-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+
+    .pharmacy-card {
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+    }
+
+    .pharmacy-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .pharmacy-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .pharmacy-info {
+        padding: 15px;
+    }
+
+    .pharmacy-name {
+        color: #00b894;
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .pharmacy-details {
+        color: #555;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .pharmacy-details strong {
+        color: #1e90ff;
+    }
+
+    footer {
+        background-color: #006d77;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 40px;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Partner Pharmacy</h1>
+</header>
+<div class="login-container">
+<nav>
+     <img src="bb.png" alt="HealthNex Logo" style="width: 160px; height: 180px;">
+    <ul>
+       
+        <li><a href="hospital.html">Hospitals</a></li>
+        <li><a href="scan.html">Scan</a></li>
+        <li><a href="gym.html">Gyms</a></li>
+        <li><a href="insurance.html">Insurance</a></li>
+        <li><a href="home.html">Home</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h2>Pharmacies We Work With </h2>
+
+    <div class="pharmacy-gallery">
+        <div class="pharmacy-card">
+            <img src="ph5.jpg" alt="Leroy Pharmacy">
+            <div class="pharmacy-info">
+                <div class="pharmacy-name">Leroy Pharmacy</div>
+                <div class="pharmacy-details">
+                    <p><strong>Address:</strong> 123 Health Street, Accra, Ghana</p>
+                    <p><strong>Phone:</strong> +233 20 235 1576</p>
+                    <p><strong>Email:</strong> info@leyInsurance.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pharmacy-card">
+            <img src="ph.jpg" alt="Obiba Pharmacy">
+            <div class="pharmacy-info">
+                <div class="pharmacy-name">Obiba Pharmacy</div>
+                <div class="pharmacy-details">
+                    <p><strong>Address:</strong> 45 Green Avenue, Kumasi, Ghana</p>
+                    <p><strong>Phone:</strong> +233 55 089 9525</p>
+                    <p><strong>Email:</strong> contact@obibacares.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pharmacy-card">
+            <img src="ph2.jpg" alt="LifeCare General pharmacy">
+            <div class="pharmacy-info">
+                <div class="pharmacy-name">Yolanda Pharmacy</div>
+                <div class="pharmacy-details">
+                    <p><strong>Address:</strong> 88 Wellness Drive, Takoradi, Ghana</p>
+                    <p><strong>Phone:</strong> +233 53 820 0528</p>
+                    <p><strong>Email:</strong> lifecare@Yolcares.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pharmacy-card">
+            <img src="ph3.jpg" alt="Jenice pharmacy">
+            <div class="pharmacy-info">
+                <div class="pharmacy-name">Jenice Pharmacy</div>
+                <div class="pharmacy-details">
+                    <p><strong>Address:</strong> 9 Oak Road, Tema, Ghana</p>
+                    <p><strong>Phone:</strong> +233 24 672 6272</p>
+                    <p><strong>Email:</strong> Jenice@pharma.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pharmacy-card">
+            <img src="ph4.jpg" alt="Koom Pharmacy">
+            <div class="pharmacy-info">
+                <div class="pharmacy-name">Koom Pharmacy</div>
+                <div class="pharmacy-details">
+                    <p><strong>Address:</strong> 22 Jubilee Street, Cape Coast, Ghana</p>
+                    <p><strong>Phone:</strong> +233 20 406 4561</p>
+                    <p><strong>Email:</strong>info@Koominsurance.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+   <marquee> &copy; 2025 Health Nex | All Rights Reserved</marquee>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Nex - Partner Hospitals</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: #f5f7fa;
+    }
+
+    header {
+        background: linear-gradient(135deg, #1e90ff, #00b894);
+        padding: 20px;
+        color: white;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+    }
+
+    /* Navigation Bar */
+    nav {
+        background-color: white;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        padding: 10px 0;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+        flex-wrap: wrap;
+    }
+
+    nav ul li {
+        margin: 5px 15px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #006d77;
+        font-weight: 600;
+        padding: 8px 15px;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        background-color: #00b894;
+        color: white;
+    }
+
+    /* Hospitals Section */
+    section {
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    h2 {
+        color: #006d77;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .hospital-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+
+    .hospital-card {
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+    }
+
+    .hospital-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .hospital-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .hospital-info {
+        padding: 15px;
+    }
+
+    .hospital-name {
+        color: #00b894;
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .hospital-details {
+        color: #555;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .hospital-details strong {
+        color: #1e90ff;
+    }
+
+    footer {
+        background-color: #006d77;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 40px;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Partner Hospitals</h1>
+</header>
+
+<nav>
+    <img src="bb.png" alt="HealthNex Logo" style="width: 150px; height: 180px;">
+    <ul>
+       
+        <li><a href="scan.html">Scan</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="gym.html">Gyms</a></li>
+        <li><a href="insurance.html">Insurance</a></li>
+        <li><a href="home.html">Home</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h2>Hospitals We Work With</h2>
+
+    <div class="hospital-gallery">
+        <div class="hospital-card">
+            <img src="hs1.jpg" alt="Sunshine Medical Center">
+            <div class="hospital-info">
+                <div class="hospital-name">Sunshine Medical Center</div>
+                <div class="hospital-details">
+                    <p><strong>Address:</strong> 123 Health Street, Accra, Ghana</p>
+                    <p><strong>Phone:</strong> +233 20 456 7890</p>
+                    <p><strong>Email:</strong> info@sunshinemedical.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hospital-card">
+            <img src="hs2.jpg" alt="Blue Valley Hospital">
+            <div class="hospital-info">
+                <div class="hospital-name">Blue Valley Hospital</div>
+                <div class="hospital-details">
+                    <p><strong>Address:</strong> 45 Green Avenue, Kumasi, Ghana</p>
+                    <p><strong>Phone:</strong> +233 55 234 5678</p>
+                    <p><strong>Email:</strong> contact@bluevalleyhosp.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hospital-card">
+            <img src="hs3.jpeg" alt="LifeCare General Hospital">
+            <div class="hospital-info">
+                <div class="hospital-name">LifeCare General Hospital</div>
+                <div class="hospital-details">
+                    <p><strong>Address:</strong> 88 Wellness Drive, Takoradi, Ghana</p>
+                    <p><strong>Phone:</strong> +233 24 987 6543</p>
+                    <p><strong>Email:</strong> lifecare@hospital.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hospital-card">
+            <img src="hs4.jpeg" alt="GreenCross Specialist Clinic">
+            <div class="hospital-info">
+                <div class="hospital-name">GreenCross Specialist Clinic</div>
+                <div class="hospital-details">
+                    <p><strong>Address:</strong> 9 Oak Road, Tema, Ghana</p>
+                    <p><strong>Phone:</strong> +233 30 456 1122</p>
+                    <p><strong>Email:</strong> greencross@clinic.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hospital-card">
+            <img src="hs5.jpg" alt="Royal Health Hospital">
+            <div class="hospital-info">
+                <div class="hospital-name">Royal Health Hospital</div>
+                <div class="hospital-details">
+                    <p><strong>Address:</strong> 22 Jubilee Street, Cape Coast, Ghana</p>
+                    <p><strong>Phone:</strong> +233 27 876 5432</p>
+                    <p><strong>Email:</strong> info@royalhealth.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <marquee>&copy; 2025 Health Nex | All Rights Reserved</marquee>
+</footer>
+
+</body>
+</html>

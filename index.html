@@ -1,0 +1,92 @@
+<DOCTYPE html>
+<html lang="en"> 
+    <head>
+        <title>HealthNex Login</title>
+    
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family:"Poppins",sans-serif;
+            background: linear-gradient(135deg,#1e90ff,#00b894);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .login-container{
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            width: 350px;
+            height: 580px;
+            padding: 30px 30px;
+            text-align: center;
+        }
+        .login-container img{
+            width: 200px;
+            height: 300px;
+            margin-bottom: 15px;
+            border-radius: 50%;
+        }
+        .login-container h2{
+            color: #006d77;
+            margin-bottom: 25px;
+        }
+        .login-container input{
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius:8px;
+            outline: none;
+            transition: 0.3s;
+        }
+        .login-container input:focus{
+            border-color: #00b894;
+            box-shadow: 0 0 5px #00b894;
+        }
+        .login-container button{
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(135deg, #1e90ff, #00b894);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+        .login-container button:hover{
+            opacity: 0.9;
+        }
+        .login-container p{
+            margin-top: 15px;
+            font-size: 14px;
+            color: #555;
+        }
+        .login-container a{
+            color: #1e90ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .login-container a:hover{
+            text-decoration: underline;
+        }
+    </style>
+    </head>
+    <body>
+        <marquee><h3 style="color:white;">SCAN SMARTER. LIVE LONGER</h3></marquee>
+        <div class="login-container">
+            <img src="bb.png" alt="HealthNex Logo" width="20px" height="15px">
+            <h2>Login to Health Nex</h2>
+            <form action="home.html">
+                <input type="text" placeholder="Enter Email" required><br>
+                <input type="password" placeholder="Enter Password" required><br>
+                <button type="submit">Login</button>
+            </form>
+            <p><a href="create.html">New To Health Nex? Click to Join Now</a></p>
+    </body>
+
+</html>
